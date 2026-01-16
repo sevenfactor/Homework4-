@@ -1,0 +1,333 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar-logo{
+    border-bottom: 3px solid #1aff00;
+    width: 150%;
+    height: 10;
+    display: flex;
+     background-color: #d3d3d3;
+}
+.navbar-logo img{
+    
+    width: 10%;
+    
+}
+
+.job1 {
+display: flex;
+
+/* justify-content: space-between; */
+
+}
+.job1 h5 {
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  margin: 1px;
+  padding: 1px;
+  font-size: 10px;
+   position : relative;
+    left: 100%;
+}
+
+.job1 p{
+    display: flex;
+    justify-content: center;
+     align-items: center;
+     position : relative;
+    left: 160%;
+}
+
+.job1 h4 {
+    display: flex;
+    justify-content: center;
+     align-items: center;
+    color: #000000;
+  margin: 1px;
+  padding: 1px;
+  font-size: 10px;
+   position : relative;
+    left: 160%;
+
+ 
+}
+
+
+.title {
+    position : relative;
+    left: 10px;
+    bottom: -12px;
+}
+
+.docs {
+    width: 300px;
+    height: 150px;
+    /* border : 5px solid #2e2f2f; */
+    box-shadow: -4px 1px 18px 1px black;
+    background-color: rgb(255, 255, 255);
+    border-radius: 8px;
+    margin: 15px auto;
+    position : relative;
+    right: 30%;
+    top: 40px;
+}
+
+.docs h5{
+    color: #000000;
+     display: flex;
+    justify-content: flex-end;
+     align-items: center;
+     position : relative;
+     top: 50px;
+     right: 10px;
+}
+
+.LVL{
+display: flex;
+    justify-content: flex-end;
+     align-items: center;
+     position : relative;
+     top: 50px;
+     right: 10px;
+
+}
+
+.THB {
+    display: flex;
+    justify-content: flex-end;
+     align-items: center;
+     position : relative;
+     top: 50px;
+     right: 40px;
+}
+
+.rectangle {
+    width: 150px;    
+    height: 100px; 
+    background-color: #639cd4;
+    position : absolute;
+    left: 10%;
+    top: 15px;
+    border-radius: 20px;
+}
+
+.rectangle h3{
+    color: white;
+    position : relative;
+     top: 35px;
+     left: 10px;
+}
+
+.rectangle p{
+    color: white;
+    position : relative;
+     top: 35px;
+     left: 10px;
+}
+
+.fa-file-lines {
+    width: 20px;
+    height: 20px;
+    border-radius: 10%;
+    background-color: rgb(255, 255, 255);
+     position : absolute;
+    left: 10%;
+    top: 15px;
+}
+
+.fa-trash{
+     display: flex;
+     justify-content: center;
+    align-items: center;
+     border: 1px solid rgb(1, 255, 47);
+     width: 30px;
+    height: 30px;
+    overflow: hidden;
+    border-radius: 50%;
+   
+   
+}
+
+
+
+
+
+
+
+
+
+
+
+.slides {
+    width: 300px;
+    height: 150px;
+    /* border : 5px solid #2e2f2f; */
+    box-shadow: -4px 1px 18px 1px black;
+    background-color: rgb(255, 255, 255);
+    border-radius: 8px;
+    margin: 15px auto;
+    position : relative;
+    right: 30%;
+    top: 40px;
+}
+
+.slides h5{
+    color: #000000;
+     display: flex;
+    justify-content: flex-end;
+     align-items: center;
+     position : relative;
+     top: 50px;
+     right: 10px;
+}
+
+.LVL{
+display: flex;
+    justify-content: flex-end;
+     align-items: center;
+     position : relative;
+     top: 50px;
+     right: 10px;
+
+}
+
+.LVL input{
+    inline-size: 10px;
+    block-size: 10px;
+    border-radius: 20px;
+    background-color: #1aff00;
+    
+}
+
+.THB {
+    display: flex;
+    justify-content: flex-end;
+     align-items: center;
+     position : relative;
+     top: 50px;
+     right: 40px;
+}
+
+.rectangle2 {
+    width: 150px;    
+    height: 100px; 
+    background-color: #cdae3e;
+    position : absolute;
+    left: 10%;
+    top: 15px;
+    border-radius: 20px;
+}
+
+.rectangle2 h3{
+    color: white;
+    position : relative;
+     top: 35px;
+     left: 10px;
+}
+
+.rectangle2 p{
+    color: white;
+    position : relative;
+     top: 35px;
+     left: 10px;
+}
+
+
+    
+
+
+
+.ol {
+    width: 300px;
+    height: 300px;
+    /* border : 5px solid #2e2f2f; */
+    box-shadow: -4px 1px 18px 1px black;
+    background-color: rgb(255, 255, 255);
+    border-radius: 8px;
+    margin: 15px auto;
+    position : relative;
+    left: 5%;
+    top: -280px;
+}
+
+.ol h1{
+     position : absolute;
+    left: 10px;
+    top: 10px;
+}
+
+.ol h5{
+     position : absolute;
+    left: 10px;
+    top: 50px;
+}
+
+
+.fa-ticket {
+ font-size: 20px;
+     position : absolute;
+    left: 1%;
+    right: -1%;
+    top: 80px;
+}
+
+
+.THB3 {
+    display: flex;
+    justify-content: flex-end;
+     align-items: center;
+     position : relative;
+     top: 50px;
+     right: 20px;
+}
+
+.promo-input {
+    width: 150px;
+    height: 25px;
+     position : absolute;
+    left: 10%;
+   bottom: 65%;
+}
+
+.testbtn {
+     width: 70px;
+    height: 25px;
+     position : absolute;
+    left: 70%;
+    bottom: 65%;
+}
+
+
+.TP{
+    width: 250px;
+    height: 25px;
+    border-top: 1px solid #000000;
+     position : absolute;
+     bottom: 40%;
+    left: 10%;
+}
+
+.THB300 {
+    display: flex;
+    justify-content: flex-end;
+     align-items: center;
+     position : relative;
+     top: 150px;
+     right: 20px;
+     color: #81e697;
+     font-weight: bold;
+}
+
+.LTC
+{
+    background-color: #1aff00;
+      width: 250px;
+    height: 25px;
+     position : absolute;
+    right: 9px;
+    top: 30px;
+}
